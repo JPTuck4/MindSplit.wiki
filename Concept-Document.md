@@ -18,7 +18,7 @@
 
 This game was inspired by the board game Magic Maze pictured below, a cooperative game where players work together to move warriors through a shopping mall so they can find their weapons. The catch is each player can only move the pawns in one direction and players aren't alowed to communicate by any means other than a big red pawn called the 'do something' pawn. They can put this pawn in front of someone at any time in order to passive aggresively inform them that they need to do something.
 
-![Magic Maze](MagicMaze.jfif)
+![Magic Maze](https://github.com/JPTuck4/MindSplit/blob/15cb6d70299bfb35941b22bddd82b32cc41aff21/MagicMaze.jfif)
 
 **X-Statement:** Work with your friends to simultaneously control multiple shapes! Can many minds move as one?
 
