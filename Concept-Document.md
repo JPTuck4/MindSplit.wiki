@@ -2,11 +2,11 @@
 *By JP Tucker*  
 02/10/22 v1
 ## Table of Contents
-- Game Overview  
-- Game Features  
-- Platform Requirements  
-- Game Objectives  
-- Game Synopsis  
+- [Game Overview](https://github.com/JPTuck4/MindSplit/wiki/Concept-Document#game-overview)  
+- [Game Features](https://github.com/JPTuck4/MindSplit/wiki/Concept-Document#game-features)    
+- [Platform Requirements](https://github.com/JPTuck4/MindSplit/wiki/Concept-Document#platform-requirements)    
+- [Game Objectives](https://github.com/JPTuck4/MindSplit/wiki/Concept-Document#game-objectives)    
+- [Game Synopsis](https://github.com/JPTuck4/MindSplit/wiki/Concept-Document#game-synopsis)    
 
 ## Game Overview
 **Title:** MindSplit  
